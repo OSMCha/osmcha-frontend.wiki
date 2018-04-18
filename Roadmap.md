@@ -11,7 +11,7 @@
 - Be responsive to community requests and make the project more community driven
 - Backend improvements
   - Refactor the Feature model to reduce the amount of data stored in the database, that way we can register a large number of Features (https://github.com/willemarcel/osmcha-django/issues/134)
-  - Clean up the Suspicion Reasons, merging some of them or indicating the ones that are inactive (https://github.com/willemarcel/osmcha-django/issues/136) 
+  - Clean up the Suspicion Reasons, merging some of them (**done!**) or indicating the ones that are inactive (https://github.com/willemarcel/osmcha-django/issues/136) 
   - Keep the backend updated with the new versions of Django and its dependencies (https://github.com/willemarcel/osmcha-django/issues/137)
 - Frontend improvements
   - Improve the interface of OSMCha, adding some new features and making it easier to use
@@ -19,7 +19,7 @@
     - Fix bug in layer toggle (https://github.com/mapbox/osmcha-frontend/issues/250) - **done!**
     - Remove automatic comments and allow the users to post comments on a changeset from inside OSMCha (https://github.com/mapbox/osmcha-frontend/issues/248) - **done!**
     - Allow users to whitelist other users (https://github.com/mapbox/osmcha-frontend/issues/127)
-    - Improve user changesets filter page (https://github.com/mapbox/osmcha-frontend/issues/178 and https://github.com/mapbox/osmcha-frontend/issues/215)
+    - Improve user changesets filter page (https://github.com/mapbox/osmcha-frontend/issues/178)
     - Visualize filter results in a map (show bbox of all changesets found on a filter) (https://github.com/mapbox/osmcha-frontend/issues/165)
     - Make more clear if a changeset is not in our database (https://github.com/mapbox/osmcha-frontend/issues/155)
     - Show name of filters instead of its ids (https://github.com/mapbox/osmcha-frontend/issues/204)
