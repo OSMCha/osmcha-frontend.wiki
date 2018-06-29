@@ -15,7 +15,7 @@
 - Backend improvements
   - Refactor the Feature model to reduce the amount of data stored in the database, that way we can register a large number of Features (https://github.com/willemarcel/osmcha-django/issues/134) - (**doing...**)
   - Clean up the Suspicion Reasons, merging some of them (**done!**) or indicating the ones that are inactive (https://github.com/willemarcel/osmcha-django/issues/136) 
-  - Keep the backend updated with the new versions of Django and its dependencies (https://github.com/willemarcel/osmcha-django/issues/137) (**done! Preparing for deploy**)
+  - Keep the backend updated with the new versions of Django and its dependencies (https://github.com/willemarcel/osmcha-django/issues/137) (**done!**)
 - Frontend improvements
   - Improve the interface of OSMCha, adding some new features and making it easier to use
     - Allow to filter changesets by admin area or drawing a polygon (https://github.com/mapbox/osmcha-frontend/issues/208 and https://github.com/mapbox/osmcha-frontend/issues/133) - **done!**
@@ -35,7 +35,7 @@
 - Make it possible to push a changeset review from other QA tools
 - Review osm-compare functions:
   - Improve the precision and reduce the number of false positive results - **done!**
-  - Remove the functions that are not very useful to the community
+  - Remove the functions that are not very useful to the community - **done!**
   - Improve documentation of functions
 - Allow the community to create osm-compare functions to monitor the types of features they are interested on.
   - Improve documentation about how to create new functions
