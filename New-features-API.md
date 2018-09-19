@@ -42,3 +42,7 @@ The features will be serialized only in the changesets view, on the same `featur
    "note": "details about the suspicion"
 }]
 ```
+
+## Permissions
+
+Only staff users have permissions to post features to OSMCha. If you would like to monitor some kind of feature changes and would like to have it registered in OSMCha, please contact-us opening a [GitHub issue](https://github.com/mapbox/osmcha-frontend/issues) or on our [mailing list](https://lists.openstreetmap.org/listinfo/osmcha-dev).
