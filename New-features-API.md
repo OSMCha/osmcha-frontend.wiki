@@ -19,7 +19,7 @@ The new features endpoint will store the features data as a JSONField of its cha
 }
 ```
 
-The first four fields are required, the others are optional. Reasons can receive also a list of ids, instead of a list of names. A reason needs to be created previously in the database before using it.
+The first four fields are required, the others are optional. Reasons can receive also a list of ids, instead of a list of names. Any other field you add to the request content will not be saved on the database. Check the [list of existing suspicion reasons](https://osmcha.mapbox.com/api/v1/suspicion-reasons/), if you want to flag features with another reason, just add the name of the new reason inside the `reasons` field and it will be created when the request is received by the server.
 
 ### Old format endpoint
 
