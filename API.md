@@ -22,6 +22,8 @@ Go back to the other OSMCha tab and copy the `id` of the filter that you saved
 (it's available on the tab URL or on the Saved Filters section of your user page.
 Paste it in the `id` field of the `get /api/v1/aoi/{id}/` section.
 
+Note: saving a filter is the easiest way to make that API query, but if you want, you can pass the filters params directly to the changesets endpoint (https://osmcha.mapbox.com/api-docs/#!/changesets/changesets_list) 
+
 ### Using other software to reach the API
 
 * curl
