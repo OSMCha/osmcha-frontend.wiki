@@ -24,7 +24,7 @@ Paste it in the `id` field of the `get /api/v1/aoi/{id}/` section.
 
 The response will be a GeoJSON, containing the BBOX of the changeset and all metadata we have registered on our database.
 
-Note: saving a filter is the easiest way to make that API query, but if you want, you can pass the filters params directly to the changesets endpoint (https://osmcha.mapbox.com/api-docs/#!/changesets/changesets_list).
+_Note: saving a filter is the easiest way to make that API query, but if you want, you can pass the filters params directly to the changesets endpoint (https://osmcha.mapbox.com/api-docs/#!/changesets/changesets_list)._
 
 ### Pagination
 
