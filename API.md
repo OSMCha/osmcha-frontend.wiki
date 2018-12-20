@@ -35,3 +35,5 @@ To navigate through the results page, add the `page` param. And to define the nu
 * curl
 
 `curl -X GET --header 'Accept: application/json' --header 'Authorization: Token <your-token>' 'https://osmcha.mapbox.com/api/v1/aoi/<aoi_id>/changesets/'`
+
+**Note:** the word `Token` needs to be present in the `Authorization` header, otherwise it will not work.
