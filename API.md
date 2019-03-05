@@ -18,6 +18,8 @@ Open another tab in your browser, access https://osmcha.mapbox.com/api-docs/#!/a
 click on the Authorize button. Paste `Token <the_token_code_you_copied_from_your_user_page>`
 and click on the authorize button.
 
+_**Important: remember to add the word `Token` before you token value.**_
+
 Go back to the other OSMCha tab and copy the `id` of the filter that you saved
 (it's available on the tab URL or on the Saved Filters section of your user page.
 Paste it in the `id` field of the `get /api/v1/aoi/{id}/` section.
