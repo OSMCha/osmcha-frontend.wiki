@@ -1,4 +1,4 @@
-The mapping teams JSON format we use is composed by an array of objects. The only required key inside the object is `username`, but you can add other information, for example the OSM user `uid`, the date the user joined the team(`joined`) and the date user left it (`left`).
+The mapping teams `JSON` format we use is composed by an `array` of `objects`. The only required key inside the object is `username`, but you can add other information, for example the OSM user `uid`, the date the user joined the team(`joined`) and the date user left it (`left`).
 
 For example:
 
