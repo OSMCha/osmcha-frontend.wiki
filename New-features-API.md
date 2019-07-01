@@ -11,7 +11,7 @@ The new features endpoint will store the features data as a JSONField of its cha
    "osm_id": "4321",
    "changeset": 1234,
    "osm_type": "node",
-   "reasons": ["Other reason", "Large building"]
+   "reasons": ["Other reason", "Large building"],
    "version": 54,
    "name": "Tall Building",
    "primary_tags": {"office": "coworking", "building": "yes"},
